@@ -24,8 +24,27 @@ To cancel the Script, use menu again. After that, the usual software functionali
 It may be necessary to increase the height in text frames for running headers, since now the text is not blocked by a text variable and is placed freely.
 
 # How to Make Line Breaks
-We had to go to the trick and use the Non-joiner marker not by its primary purpose.
+We had to go to the trick and use the **Non-joiner** marker not by its primary purpose.
 
-In the header, which is transferred to the Running Header, before the word you want to start a new line, just insert a Non-joiner.
+In the header, which is transferred to the Running Header, before the word you want to start a new line, just insert a _Non-joiner_.
 This sign does not have a width at all, so its insertion will not affect the overall appearance.
+
+# How It Works
+The main interest in this script will arise among those who produce books. It is also possible that it will be producers of text-oriented magazines.
+The rules for arranging running headers and page numbers are as follows:
+- headings are not placed on empty pages or on such pages where the entire area is occupied by an illustration;
+- headings are not put on the first pages of sections;
+- page numbers are not placed on empty pages or pages, the entire area of ​​which is occupied by an illustration;
+- page numbers are not put on the last pages of sections.
+These rules can be configured through the menu.
+
+Each open document has its own set of rules, so you can keep several documents open at once.
+
+The script runs continuously, tracking the actions of the user. Documents for which the script has not been activated, are not subjected to any processing at all, so you will not need to uninstall the script.
+
+The script will automatically rebuild all the running headers as soon as the user saves the document. The document will be saved after the script runs.
+
+The work produced by this script will remain even if the document is opened on another computer without a script installed.
+
+The document can be edited with any level of complexity, but it is desirable to re-save it later on a computer with an installed script.
 
