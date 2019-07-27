@@ -57,3 +57,13 @@ We create another additional layer, on which we will copy the text frames from t
 Now we turn off visibility for the first layer. For the second layer, we transform all text variables into plain text and slightly correct it if necessary.
 We have preserved the integrity with the master spreads and did not break ties with them, but at the same time we got rid of the blocked text variable, which cannot be stylized as we would like.
 Finally, script controls the visibility of text frames for pages that are processed according to the rules mentioned at the very beginning.
+
+# Supporting Locales
+
+The script interface can be localized if desired. The default language is English. Ukrainian and Russian locales are also provided.
+To create another locale, you need to copy English and rename a copy choosing standard coding for the language and country that are supported in InDesign:
+ERH_0.1.2-**en_US**.xml - for American English,
+ERH_0.1.2-**uk_UA**.xml - for Ukrainian Language,
+ERH_0.1.2-**ru_RU**.xml - for Russian Language,...
+Files are in the "resources" folder.
+Unnecessary files can be deleted (except English - ERH_0.1.2-**en_US**.xml).
