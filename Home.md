@@ -62,8 +62,8 @@ Finally, script controls the visibility of text frames for pages that are proces
 
 The script interface can be localized if desired. The default language is English. Ukrainian and Russian locales are also provided.
 To create another locale, you need to copy English and rename a copy choosing standard coding for the language and country that are supported in InDesign:
-ERH_0.1.2-**en_US**.xml - for American English,
-ERH_0.1.2-**uk_UA**.xml - for Ukrainian Language,
-ERH_0.1.2-**ru_RU**.xml - for Russian Language,...
+- ERH_0.1.2-**en_US**.xml - for American English,
+- ERH_0.1.2-**uk_UA**.xml - for Ukrainian Language,
+- ERH_0.1.2-**ru_RU**.xml - for Russian Language,...
 Files are in the "resources" folder.
-Unnecessary files can be deleted (except English - ERH_0.1.2-**en_US**.xml).
+Unnecessary files can be deleted (except English - ERH_0.1.2-en_US.xml).
