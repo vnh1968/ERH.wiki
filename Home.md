@@ -48,3 +48,12 @@ The work produced by this script will remain even if the document is opened on a
 
 The document can be edited with any level of complexity, but it is desirable to re-save it later on a computer with an installed script.
 
+Regarding what the script is doing.
+The script scans the list of all text variables and searches for variables such as Running Header (Paragraph Style).
+Then we compile a list of paragraphs with the appropriate headings in order to take, if necessary, the numbering of the paragraph, which would have been lost under standard processing.
+Then the script scans all text frames on the master spreads and searches for markers of text variables and page numbers.
+Such text frames are transferred to a special layer in order not to look for them every time.
+We create another additional layer, on which we will copy the text frames from the first one.
+Now we turn off visibility for the first layer. For the second layer, we transform all text variables into plain text and slightly correct it if necessary.
+We have preserved the integrity of the master reversals and did not break ties with them, but at the same time we got rid of the blocked text variable, which cannot be stylized.
+Finally, we control the visibility of text frames for pages that are processed according to the rules mentioned at the very beginning.
