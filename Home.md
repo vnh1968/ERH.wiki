@@ -65,5 +65,8 @@ To create another locale, you need to copy English and rename a copy choosing st
 - ERH_0.1.2-**en_US**.xml - for American English,
 - ERH_0.1.2-**uk_UA**.xml - for Ukrainian Language,
 - ERH_0.1.2-**ru_RU**.xml - for Russian Language,...
-Files are in the "resources" folder.
+
+The renamed file must be edited using any editor that supports working with XML files.
+
+The specified files are in the "resources" folder.
 Unnecessary files can be deleted (except English - ERH_0.1.2-en_US.xml).
