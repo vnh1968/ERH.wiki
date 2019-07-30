@@ -7,7 +7,7 @@ If the original heading paragraph is numbered, the numbering in the text variabl
 The proposed script solves the problems listed above.
 
 # Installation
-To install the script you just need to unpack the archive into the Scripts folder of InDesign. This will create a folder hierarchy that should not be broken. No script files should be copied outside the main ERH folder, even if it seems to you that this is incorrect.
+To install the script you just need to unpack the archive ERH1335 into InDesign's Scripts folder. This will create a folder hierarchy that should not be broken. No script files should be copied outside the main ERH folder, even if it seems to you that this is incorrect.
 After you unzip the script, you should restart the InDesign.
 
 To Apple MAC users: The script was tested only on the MS Windows platform. Since there is no dependence on system resources, you can test the script on MacOs.
