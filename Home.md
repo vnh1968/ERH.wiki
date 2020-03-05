@@ -73,3 +73,7 @@ The renamed file must be edited using any editor that supports working with XML 
 
 The specified files are in the "resources" folder.
 Unnecessary files can be deleted (except English file - ERH_0.1.2-en_US.xml).
+
+# Known Issues
+
+If you are using a localized version of InDesign, there may be nuances with the display of menu items. If the interface labels are not localized according to the active locale, the English version is selected by default.
