@@ -15,7 +15,7 @@ To Apple MAC users: The script was tested only on the MS Windows platform. Since
 # How to Start
 You do not have to change the usual working style with headlines. Everything that you did before - creating text variables and placing them in text frames on the master spreads, remains as before. The difference is in how running headers will appear on pages.
 
-In the "Type" menu, select "Extended Running Headers & Page Numbering" and then select "Start ERH with active document." Below in the menu there are three points of rules that can be used. If a rule is activated, it will become checked. 
+In the "**Type**" menu, select "**Extended Running Headers & Page Numbering**" and then select "**Start ERH with active document.**" Below in the menu there are three points of rules that can be used. If a rule is activated, it will become checked. 
 
 # How to Cancel
 To cancel the Script, use menu again. After that, the usual software functionality will return.
