@@ -58,7 +58,7 @@ Now we turn off visibility for the first layer. For the second layer, we transfo
 We have preserved the integrity with the master spreads and did not break ties with them, but at the same time we got rid of the blocked text variable, which cannot be stylized as we would like.
 Finally, script controls the visibility of text frames for pages that are processed according to the rules mentioned at the very beginning.
 
-# Supported Locales
+# Supported Locales and Translation
 
 Localization of the script is available only for localized versions of InDesign.
 The script interface can be localized if desired. The default language is English. 
@@ -73,6 +73,8 @@ The renamed file must be edited using any editor that supports working with XML 
 
 The specified files are in the "resources" folder.
 Unnecessary files can be deleted (except English file - ERH_0.1.2-en_US.xml).
+
+If you have the opportunity and desire to help with the localization of the interface, you can [send me the file](mailto:vnh1968@gmail.com)  ERH_0.1.2-**en_US**.xml for public placement 
 
 # Known Issues
 
