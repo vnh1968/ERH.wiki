@@ -74,7 +74,7 @@ The renamed file must be edited using any editor that supports working with XML 
 The specified files are in the "resources" folder.
 Unnecessary files can be deleted (except English file - ERH_0.1.2-en_US.xml).
 
-If you have the opportunity and desire to help with the localization of the interface, you can [send me the file](mailto:vnh1968@gmail.com)  ERH_0.1.2-**en_US**.xml for public placement 
+If you have the opportunity and desire to help with the localization of the interface, you can [send me the file](mailto:vnh1968@gmail.com)  ERH_0.1.2-**en_US**.xml for public placement, where **en_US** must be replaced by the appropriate locale name.
 
 # Known Issues
 
