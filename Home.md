@@ -65,6 +65,7 @@ The script interface can be localized if desired. The default language is Englis
 Ukrainian and Russian locales are also provided. 
 To create another locale, you need to copy English one and rename a copy using standard codes for the language and country that are supported in InDesign:
 - ERH_0.1.2-**en_US**.xml - for American English,
+- ERH_0.1.2-**en_UK**.xml - for British English,
 - ERH_0.1.2-**uk_UA**.xml - for Ukrainian localized version of InDesign,
 - ERH_0.1.2-**ru_RU**.xml - for Russian localized version  of InDesign,...
 
