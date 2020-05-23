@@ -1,5 +1,5 @@
 # Welcome to the ERH wiki!
-Extended Running Headers (ERH) is a startup script for Adobe InDesign CC (2017+).
+Extended Running Headers (ERH) is a startup script for Adobe InDesign CC (2020+).
 
 Text variables used within Running Headers have the unpleasant property to block text in one unbreakable line. The locked text also cannot be properly styled.
 If the original heading paragraph is numbered, the numbering in the text variable is lost.
@@ -7,8 +7,10 @@ If the original heading paragraph is numbered, the numbering in the text variabl
 The proposed script solves the problems listed above.
 
 # Installation
-To install the script you just need to unpack the archive ERH1335 into InDesign's Scripts folder. This will create a folder hierarchy that should not be broken. No script files should be copied outside the main ERH folder, even if it seems to you that this is incorrect.
-After you unzip the script, you should restart the InDesign.
+To install the script you just need to unpack the archive ERH into InDesign's Scripts folder. This will create a folder hierarchy that should not be broken. No script files should be copied outside the main ERH folder, even if it seems to you that this is incorrect.
+After you put the script folder ERH into folder named 'Scripts,' in the root folder where InDesign is located, you should restart the InDesign.
+
+The script starts working immediately after the start of InDesign, do not try to run it like a regular script through the script panel.
 
 To Apple MAC users: The script was tested only on the MS Windows platform. Since there is no dependence on system resources, you can test the script on MacOs.
 
@@ -59,23 +61,9 @@ We have preserved the integrity with the master spreads and did not break ties w
 Finally, script controls the visibility of text frames for pages that are processed according to the rules mentioned at the very beginning.
 
 # Supported Locales and Translation
-
-Localization of the script is available only for localized versions of InDesign.
-The script interface can be localized if desired. The default language is English. 
-Ukrainian and Russian locales are also provided. 
-To create another locale, you need to copy English one and rename a copy using standard codes for the language and country that are supported in InDesign:
-- ERH_0.1.2-**en_US**.xml - for American English,
-- ERH_0.1.2-**en_UK**.xml - for British English,
-- ERH_0.1.2-**uk_UA**.xml - for Ukrainian localized version of InDesign,
-- ERH_0.1.2-**ru_RU**.xml - for Russian localized version  of InDesign,...
-
-The renamed file must be edited using any editor that supports working with XML files.
-
-The specified files are in the "resources" folder.
-Unnecessary files can be deleted (except English file - ERH_0.1.2-en_US.xml).
-
-If you have the opportunity and desire to help with the localization of the interface, you can [send me the file](mailto:vnh1968@gmail.com)  ERH_0.1.2-**en_US**.xml for public placement, where **en_US** must be replaced by the appropriate locale name.
+For version 2021 there is only an English version of the interface localization. It should work in other locales.
+Localization of the interface is planned in the near future.
 
 # Known Issues
 
-If you are using a localized version of InDesign, there may be nuances with the display of menu items. If the interface labels are not localized according to the active locale, the English version is selected by default.
+It is noticed that the script ceases to work stably when it is stored in binary form. Version 2021 will be open source.
