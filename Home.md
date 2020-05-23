@@ -1,5 +1,5 @@
 # Welcome to the ERH wiki!
-Extended Running Headers (ERH) is a startup script for Adobe InDesign CC (2020+).
+Extended Running Headers (ERH) is a startup script for Adobe InDesign CC (2021).
 
 Text variables used within Running Headers have the unpleasant property to block text in one unbreakable line. The locked text also cannot be properly styled.
 If the original heading paragraph is numbered, the numbering in the text variable is lost.
@@ -7,8 +7,9 @@ If the original heading paragraph is numbered, the numbering in the text variabl
 The proposed script solves the problems listed above.
 
 # Installation
-To install the script you just need to unpack the archive ERH into InDesign's Scripts folder. This will create a folder hierarchy that should not be broken. No script files should be copied outside the main ERH folder, even if it seems to you that this is incorrect.
-After you put the script folder ERH into folder named 'Scripts,' in the root folder where InDesign is located, you should restart the InDesign.
+To install the script you need just to unpack the file 'erh2021_2.jsx' into InDesign's **Scripts/Startup Scripts** folder. 
+
+After script installation you should restart the InDesign.
 
 The script starts working immediately after the start of InDesign, do not try to run it like a regular script through the script panel.
 
@@ -20,10 +21,10 @@ You do not have to change the usual working style with headlines. Everything tha
 In the "**Type**" menu, select "**Extended Running Headers & Page Numbering**" and then select "**Start ERH with active document.**" Below in the menu there are three points of rules that can be used. If a rule is activated, it will become checked. 
 
 # How to Cancel
-To cancel the Script, use menu again. After that, the usual software functionality will return.
+To cancel the Script, use the menu again. After that, the usual software functionality will return.
 
 # What Should Be Foreseen 
-It may be necessary to increase the height in text frames for running headers, since now the text is not blocked by a text variable and is placed freely.
+It may be necessary to increase the height in text frames for running headers since now the text is not blocked by a text variable and is placed freely.
 
 # How to Make Line Breaks
 We had to go to the trick and use the **Non-joiner** marker not by its primary purpose.
@@ -56,12 +57,12 @@ Then we compile a list of paragraphs with the appropriate headings in order to t
 Then the script scans all text frames on the master spreads and searches for markers of text variables and page numbers.
 Such text frames are transferred to a special layer in order not to look for them every time.
 We create another additional layer, on which we will copy the text frames from the first one.
-Now we turn off visibility for the first layer. For the second layer, we transform all text variables into plain text and slightly correct it if necessary.
+Now we turn off the visibility for the first layer. For the second layer, we transform all text variables into plain text and slightly correct it if necessary.
 We have preserved the integrity with the master spreads and did not break ties with them, but at the same time we got rid of the blocked text variable, which cannot be stylized as we would like.
-Finally, script controls the visibility of text frames for pages that are processed according to the rules mentioned at the very beginning.
+Finally, the script controls the visibility of text frames for pages that are processed according to the rules mentioned at the very beginning.
 
 # Supported Locales and Translation
-For version 2021 there is only an English version of the interface localization. It should work in other locales.
+For version 2021 there is only an English version of the interface localization. It should work with other locales.
 Localization of the interface is planned in the near future.
 
 # Known Issues
