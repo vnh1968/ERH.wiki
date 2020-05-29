@@ -1,11 +1,13 @@
 # Welcome to the ERH wiki!
-Extended Running Headers (ERH) is a **startup** script for Adobe InDesign CC (2021).
+Extended Running Headers (ERH) is a **startup** script for Adobe InDesign CC (2020).
 
-Text variables used within Running Headers have the unpleasant property to block text in one unbreakable line. The locked text also cannot be properly styled.
+Text variables used within Running Headers have the unpleasant feature to block text in one unbreakable line. The locked text also cannot be properly styled.
 
-If the original heading paragraph is numbered, the numbering in the text variable is lost.
+If the original heading paragraph is numbered, the numbering part in the text in corresponding replacement text of text variable will be lost.
 
-Another advantage of using a script is the reduction in the number of master spreads, which are usually used to show or hide some details. 
+The script changes the standard display of text variables for running headers. Now the text of a long running header can occupy the required number of lines and retains its numbering.
+
+Using this script reduces the number of main spreads that are commonly used to show or hide certain details of the page design.
 
 For example, the start and end pages of each section differ from regular pages in that they do not have running headings on the first pages, and page numbers are not placed on the last pages if they are placed at the bottom.
 
