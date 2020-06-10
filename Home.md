@@ -1,7 +1,7 @@
 # Welcome to the ERH wiki!
 Extended Running Headers (ERH) is a **startup** script for Adobe InDesign CC (2020).
 
-Text variables used within Running Headers have the unpleasant feature to block text in one unbreakable line. The locked text also cannot be properly styled.
+Text variables used within Running Headers have the unpleasant feature to block text in one unbreakable line. The blocked text also cannot be properly styled.
 
 If the original heading paragraph is numbered, the numbering part in the text in corresponding replacement text of text variable will be lost.
 
@@ -29,6 +29,9 @@ The script starts working immediately after the start of InDesign, do not try to
 To Apple MAC users: The script was tested only on the MS Windows platform. Since there is no dependence on system resources, you can test the script on MacOs.
 
 # How to Start
+
+The script runs automatically in each new session ID. This is due to the continuous monitoring of text updates (insertion and deletion, editing) and the corresponding correction of running headers. 
+
 You do not have to change the usual working style with headlines. Everything that you did before - creating text variables and placing them in text frames on the master spreads, remains as before. The difference is in how running headers will appear on pages.
 
 In the "**Type**" menu, select "**Extended Running Headers & Page Numbering**" and then select "**Start ERH with active document.**" Below in the menu there are three points of rules that can be used. If a rule is activated, it will become checked. 
@@ -80,4 +83,6 @@ Localization of the interface is planned in the near future.
 
 # Known Issues
 
+Now the reason for the failure to run the script on the Mac platform is being investigated. The script does not bind to system resources, consists of one file.
+The problem of launching on locales other than English was resolved.
 It is noticed that the script ceases to work stably when it is stored in binary form. Version 2021 will be open source.
