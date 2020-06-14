@@ -3,6 +3,8 @@ Extended Running Headers (ERH) is a **startup** script for Adobe InDesign CC (20
 
 Text variables used within Running Headers have the unpleasant feature to block text in one unbreakable line. The blocked text also cannot be properly styled.
 
+![Long text in Running Headers](https://i.ibb.co/HtwwKDF/Z1.png)
+
 If the original heading paragraph is numbered, the numbering part in the text in corresponding replacement text of text variable will be lost.
 
 The script changes the standard display of text variables for running headers. Now the text of a long running header can occupy the required number of lines and retains its numbering.
