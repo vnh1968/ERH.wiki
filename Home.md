@@ -24,7 +24,7 @@ There is no acceptable way to shorten the text for a running title in the exampl
 The proposed script solves the problems listed above.
 
 # Installation
-To install the script you need just to unpack the file 'erh2021_2.jsx' into InDesign's **Scripts/Startup Scripts** folder. 
+To install the script you need just to unpack the file 'erh2021_3.jsx' into InDesign's **Scripts/Startup Scripts** folder. 
 
 After script installation you should restart the InDesign.
 
