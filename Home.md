@@ -9,6 +9,8 @@ If the original heading paragraph is numbered, the numbering part in the text in
 
 The script changes the standard display of text variables for running headers. Now the text of a long running header can occupy the required number of lines and retains its numbering.
 
+![After script work](https://i.ibb.co/Zh1tVQT/Z2.png)
+
 Using this script reduces the number of main spreads that are commonly used to show or hide certain details of the page design.
 
 For example, the start and end pages of each section differ from regular pages in that they do not have running headings on the first pages, and page numbers are not placed on the last pages if they are placed at the bottom.
