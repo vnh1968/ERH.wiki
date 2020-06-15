@@ -38,6 +38,8 @@ The script runs automatically in each new session ID. This is due to the continu
 
 You do not have to change the usual working style with headlines. Everything that you did before - creating text variables and placing them in text frames on the master spreads, remains as before. The difference is in how running headers will appear on pages.
 
+![Menu Type (InDesign CC 2020)](https://i.ibb.co/Hq0L87L/Z3.png)
+
 In the "**Type**" menu, select "**Extended Running Headers & Page Numbering**" and then select "**Start ERH with active document.**" Below in the menu there are three points of rules that can be used. If a rule is activated, it will become checked. 
 
 # How to Cancel
